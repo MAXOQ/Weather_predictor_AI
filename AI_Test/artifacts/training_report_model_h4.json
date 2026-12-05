@@ -1,0 +1,110 @@
+{
+  "trained_at": "2026-10-27 20:30:56",
+  "device": "mps",
+  "train_seconds": 79.53349089622498,
+  "hparams": {
+    "hidden": 64,
+    "layers": 1,
+    "dropout": 0.3,
+    "head_hidden": 64,
+    "lr": 0.002,
+    "weight_decay": 0.01,
+    "skip": true,
+    "skip_weight_decay": 3.0,
+    "batch_size": 128,
+    "epochs": 150,
+    "patience": 30,
+    "noise_std": 0.05,
+    "seed": 1337,
+    "huber_beta": 1.0,
+    "ensemble": 5,
+    "extras": {}
+  },
+  "lookback": 5,
+  "horizon": 4,
+  "n_features": 306,
+  "elements": [
+    "TMAX",
+    "TMIN",
+    "PRCP",
+    "PMSL",
+    "AWND",
+    "WSF2",
+    "WDF2"
+  ],
+  "start": "1996-01-01",
+  "stations": "all",
+  "n_stations": 36,
+  "windows": {
+    "train": 7663,
+    "val": 1826,
+    "test": 1758
+  },
+  "test_scores": {
+    "mae_TMAX": 5.295208930969238,
+    "rmse_TMAX": 6.95283317565918,
+    "mae_TMIN": 4.941000938415527,
+    "rmse_TMIN": 6.734107494354248,
+    "mae": 5.118105411529541,
+    "rmse": 6.844344139099121
+  },
+  "val_scores": {
+    "mae_TMAX": 5.577785491943359,
+    "rmse_TMAX": 7.297079563140869,
+    "mae_TMIN": 5.281988143920898,
+    "rmse_TMIN": 7.027896404266357,
+    "mae": 5.429886341094971,
+    "rmse": 7.163752555847168
+  },
+  "baselines": {
+    "climatology": {
+      "mae_TMAX": 5.686090469360352,
+      "rmse_TMAX": 7.381689071655273,
+      "mae_TMIN": 5.382780075073242,
+      "rmse_TMIN": 7.303122043609619,
+      "mae": 5.534435749053955,
+      "rmse": 7.34251070022583
+    },
+    "persistence": {
+      "mae_TMAX": 7.188928604125977,
+      "rmse_TMAX": 9.47266960144043,
+      "mae_TMIN": 6.797342300415039,
+      "rmse_TMIN": 9.400887489318848,
+      "mae": 6.99313497543335,
+      "rmse": 9.436846733093262
+    },
+    "damped persistence": {
+      "mae_TMAX": 5.591763368498704,
+      "rmse_TMAX": 7.258785084132144,
+      "mae_TMIN": 5.302456287618645,
+      "rmse_TMIN": 7.189497174059044,
+      "mae": 5.447109828058673,
+      "rmse": 7.224224197566901
+    },
+    "ridge, lambda=30000": {
+      "mae_TMAX": 5.342288249122888,
+      "rmse_TMAX": 6.96416875577385,
+      "mae_TMIN": 4.984903316244706,
+      "rmse_TMIN": 6.766045559495446,
+      "mae": 5.163595782683797,
+      "rmse": 6.86582183617026
+    }
+  },
+  "per_model_val_rmse": [
+    7.170426368713379,
+    7.167878150939941,
+    7.164830207824707,
+    7.167452812194824,
+    7.169319152832031
+  ],
+  "ridge_lambda": 30000.0,
+  "ridge_val_rmse": 7.187771277895698,
+  "resid_std": [
+    7.289425373077393,
+    7.001424312591553
+  ],
+  "resid_bias": [
+    0.3341566026210785,
+    -0.6094321012496948
+  ]
+}

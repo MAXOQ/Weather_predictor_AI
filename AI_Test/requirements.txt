@@ -1,0 +1,6 @@
+# Python 3.10-3.13 recommended (PyTorch does not yet publish wheels for 3.14).
+torch>=2.2
+numpy>=1.26
+pandas>=2.0
+requests>=2.31
+matplotlib>=3.8
